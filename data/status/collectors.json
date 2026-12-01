@@ -2,63 +2,63 @@
   "schema_version": 1,
   "sources": {
     "akiai-reset-radar": {
-      "checked_at": "2026-11-30T11:48:01Z",
+      "checked_at": "2026-12-01T02:28:22Z",
       "state": "disabled"
     },
     "codex-reset-com": {
-      "archive_path": "data/forecasts/2026/11/30.ndjson",
-      "checked_at": "2026-11-30T11:48:01Z",
+      "archive_path": "data/forecasts/2026/12/01.ndjson",
+      "checked_at": "2026-12-01T02:28:22Z",
       "forecasts": {
-        "24h": 0.1293200304,
-        "48h": 0.2419163906
+        "24h": 0.1281274149,
+        "48h": 0.2398381954
       },
       "inserted": true,
-      "snapshot_id": "44d4c0183008e4d5d6f96f44",
+      "snapshot_id": "73ebd5c3aefeb38aa3bb7be1",
       "state": "ok"
     },
     "codex-reset-radar": {
-      "archive_path": "data/forecasts/2026/11/30.ndjson",
-      "checked_at": "2026-11-30T11:48:01Z",
+      "archive_path": "data/forecasts/2026/12/01.ndjson",
+      "checked_at": "2026-12-01T02:28:22Z",
       "forecasts": {
         "48h": 0.45
       },
       "inserted": true,
-      "snapshot_id": "1f67ae46b83fe512ea27a567",
+      "snapshot_id": "133bc3245aa1c100e692d75f",
       "state": "ok"
     },
     "codex-resets-com": {
-      "checked_at": "2026-11-30T11:48:01Z",
+      "checked_at": "2026-12-01T02:28:22Z",
       "note": "source is healthy; no active forecast watch",
       "state": "idle"
     },
     "codex-tibo-codes": {
-      "checked_at": "2026-11-30T11:48:01Z",
+      "checked_at": "2026-12-01T02:28:22Z",
       "state": "disabled"
     },
     "codexreset-org": {
-      "checked_at": "2026-11-30T11:48:01Z",
+      "checked_at": "2026-12-01T02:28:22Z",
       "error": "cannot evaluate robots.txt for https://codexreset.org/: [Errno -5] No address associated with hostname",
       "state": "error"
     },
     "codexreset-today": {
-      "checked_at": "2026-11-30T11:48:01Z",
+      "checked_at": "2026-12-01T02:28:22Z",
       "error": "no forecast values were extracted; placeholders are not archived",
       "state": "error"
     },
     "willcodexquotareset": {
-      "archive_path": "data/forecasts/2026/11/30.ndjson",
-      "checked_at": "2026-11-30T11:48:01Z",
+      "archive_path": "data/forecasts/2026/12/01.ndjson",
+      "checked_at": "2026-12-01T02:28:22Z",
       "forecasts": {
-        "48h": 0.12
+        "48h": 0.18
       },
       "inserted": true,
-      "snapshot_id": "84d7658c81abe3af91b3a5d7",
+      "snapshot_id": "0e2ee4923273a53319c35d57",
       "state": "ok"
     },
     "willcodexreset": {
-      "checked_at": "2026-11-30T11:48:01Z",
+      "checked_at": "2026-12-01T02:28:22Z",
       "state": "disabled"
     }
   },
-  "updated_at": "2026-11-30T11:48:01Z"
+  "updated_at": "2026-12-01T02:28:22Z"
 }
