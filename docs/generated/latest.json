@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:59:05Z",
+  "generated_at": "2026-12-14T17:37:29Z",
   "ground_truth_reviewed_at": "2026-09-07T08:44:00Z",
   "latest_confirmed_reset": {
     "announced_at": "2026-08-31T02:34:27.415Z",
@@ -24,15 +24,15 @@
         "collector_type": "json_api",
         "collector_version": "1",
         "forecasts": {
-          "24h": 0.1233091951,
-          "48h": 0.2314132325
+          "24h": 0.1221536632,
+          "48h": 0.229385809
         },
-        "observed_at": "2026-12-14T01:59:02Z",
-        "raw_sha256": "15755a244f2dfc9a491cb53f3ee15fe177c6182925d7eaf0b1921cd52b2e66cb",
+        "observed_at": "2026-12-14T17:37:26Z",
+        "raw_sha256": "90330342cd7fb47e833b7e02fb45b19f60b750be9197f5741dd403d0bafb139f",
         "schema_version": 1,
-        "snapshot_id": "a5ab29852253615655d275f9",
+        "snapshot_id": "be4ce9db116effff5a32f7c7",
         "source_id": "codex-reset-com",
-        "source_updated_at": "2026-12-14T01:57:49Z",
+        "source_updated_at": "2026-12-14T17:36:48Z",
         "source_url": "https://codex-reset.com/api/forecast"
       },
       "name": "Codex Reset / Tibo Radar",
@@ -40,7 +40,7 @@
       "url": "https://codex-reset.com/"
     },
     {
-      "age_hours": 671.17,
+      "age_hours": 686.81,
       "enabled": true,
       "id": "codexreset-org",
       "latest": {
@@ -72,10 +72,10 @@
         "forecasts": {
           "48h": 0.45
         },
-        "observed_at": "2026-12-14T01:59:02Z",
-        "raw_sha256": "2967f67b9b3c43821667223406978ff3f09fe79cf76eab8567f3d622a20ac081",
+        "observed_at": "2026-12-14T17:37:26Z",
+        "raw_sha256": "9fe4b9b4c23478a16db2c19d50a6d7b8ca594f3d68831e62076055a2035e4e24",
         "schema_version": 1,
-        "snapshot_id": "0b2377bda4487102775b5872",
+        "snapshot_id": "a538d97a184b3737847af3ab",
         "source_id": "codex-reset-radar",
         "source_updated_at": null,
         "source_url": "https://codexresetradar.com/"
@@ -85,7 +85,7 @@
       "url": "https://codexresetradar.com/"
     },
     {
-      "age_hours": 2203.72,
+      "age_hours": 2219.36,
       "enabled": true,
       "id": "codexreset-today",
       "latest": {
@@ -114,14 +114,14 @@
         "collector_type": "json_api",
         "collector_version": "1",
         "forecasts": {
-          "48h": 0.3
+          "48h": 0.45
         },
-        "observed_at": "2026-12-14T01:59:02Z",
-        "raw_sha256": "0e9ba9a71ee33a05ea963a24fe1b19256383d6a484d76bb1830073157427216e",
+        "observed_at": "2026-12-14T17:37:26Z",
+        "raw_sha256": "eaecb0eef287c4fb88b6d49e0ce27d69692cdb30f0dcc2f2cc1f9c6ac9177d84",
         "schema_version": 1,
-        "snapshot_id": "fb40330ab645635d11b322fb",
+        "snapshot_id": "bc54f1e0c52fe2280525d226",
         "source_id": "willcodexquotareset",
-        "source_updated_at": "2026-12-14T01:57:52Z",
+        "source_updated_at": "2026-12-14T17:15:50Z",
         "source_url": "https://www.willcodexquotareset.com/api/forecast"
       },
       "name": "Will Codex Quota Reset",
@@ -129,7 +129,7 @@
       "url": "https://www.willcodexquotareset.com/"
     },
     {
-      "age_hours": 749.09,
+      "age_hours": 764.73,
       "enabled": true,
       "id": "codex-resets-com",
       "latest": {
